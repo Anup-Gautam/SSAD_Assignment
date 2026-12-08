@@ -67,7 +67,7 @@ As a student, I want to add, view, edit, and delete smaller subtasks within an a
 As a student, I want to create, view, reschedule, and delete study sessions linked to courses or assignments on a weekly calendar so that I can plan my study time effectively.
 
 **FR-004: Detect Study Session Conflicts (G3)**  
-The system must check new and rescheduled study sessions against existing sessions before saving. If a proposed session overlaps, it must not be saved, and the student must receive a conflict message and be able to correct or cancel the proposal.
+The system must check new and rescheduled study sessions against existing sessions before saving. If a proposed session overlaps, it must not be saved, and the student must receive a conflict message and be able to correct or cancel the proposal. The overlap rule from Operational Rule 3 is formalized in `formal/session_overlap.als`.
 
 ## Deadlines and Priorities
 
